@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>iPhone — Product Showcase (inspired)</title>
+  <link rel="stylesheet" href="../CSS/style.css" />
+  <meta name="description" content="Responsive prototype product page inspired by modern smartphone sites." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Homepage">Brand</a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#specs">Specs</a>
+        <a href="#buy" class="cta">Buy</a>
+      </nav>
+
+      <button class="menu-btn" aria-expanded="false" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">New</p>
+          <h1>iPhone Horizon</h1>
+          <p class="lead">A striking design. Powerful camera system. Lightning-fast performance.</p>
+
+          <div class="hero-actions">
+            <a href="#buy" class="btn primary">Pre-order</a>
+            <a href="#features" class="btn ghost">Learn more</a>
+          </div>
+
+          <ul class="hero-meta">
+            <li>From <strong>$799</strong></li>
+            <li>Available Nov 2025</li>
+          </ul>
+        </div>
+
+        <div class="hero-media" aria-hidden="false">
+          <!-- Replace with product photo or SVG -->
+          <div class="phone-mockup" role="img" aria-label="iPhone mockup">
+            <img src="../Images/iphone.jpeg" alt="iPhone mockup" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+      <div class="container">
+        <h2 class="section-title">Key features</h2>
+
+        <div class="features-grid">
+          <article class="feature">
+            <div class="feature-icon">📸</div>
+            <h3>Pro Camera System</h3>
+            <p>Ultra-wide, wide, and telephoto lenses with next-generation computational photography.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon">⚡</div>
+            <h3>Ultra Performance</h3>
+            <p>Custom silicon delivering fast CPU and efficient battery life for all-day use.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon">🔋</div>
+            <h3>Enduring Battery</h3>
+            <p>Optimized hardware + software to stretch battery life through heavy days.</p>
+          </article>
+
+          <article class="feature">
+            <div class="feature-icon">🔒</div>
+            <h3>Privacy by Design</h3>
+            <p>Built-in protections to keep your personal information secure.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="gallery-grid">
+          <!-- Replace src with real images -->
+          <figure><img src="..//Images/gallery-1.jpeg" alt="Phone showing home screen" /></figure>
+          <figure><img src="../Images/gallery-2.jpeg" alt="Back of phone in different color" /></figure>
+          <figure><img src="../Images/gallery-3.jpeg" alt="Phone camera closeup" /></figure>
+          <figure><img src="../Images/gallery-4.jpeg" alt="Phone in hand" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specs -->
+    <section id="specs" class="specs">
+      <div class="container">
+        <h2 class="section-title">Specifications</h2>
+
+        <div class="specs-grid">
+          <dl>
+            <dt>Display</dt>
+            <dd>6.1" OLED, 120Hz ProMotion</dd>
+
+            <dt>Processor</dt>
+            <dd>Hexa-core custom chip</dd>
+
+            <dt>Storage</dt>
+            <dd>128 / 256 / 512 GB</dd>
+
+            <dt>Camera</dt>
+            <dd>48MP main, 12MP ultra-wide, 12MP telephoto</dd>
+
+            <dt>Battery</dt>
+            <dd>Up to 22 hours video playback</dd>
+          </dl>
+
+          <div class="specs-cta">
+            <p class="muted">Trade-in available. Learn more about financing and carrier options.</p>
+            <a id="buy" class="btn primary large" href="#">Buy now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer callout -->
+    <section class="promo">
+      <div class="container">
+        <p>Special offer — free shipping and 1 year warranty included</p>
+        <a class="btn ghost" href="#buy">Get offer</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" >
+    <div class="container footer-inner">
+        
+      <div class="footer-col">
+        <a class="logo" href="#">Brand</a>
+        <p class="muted">© 2025 Brand Inc. All rights reserved.</p>
+      </div>
+
+      <div class="footer-col">
+        <nav aria-label="Footer">
+          <a href="#">Shop</a>
+          <a href="#">Support</a>
+          <a href="#">Legal</a>
+        </nav>
+      </div>
+
+      <div class="footer-col">
+        <select aria-label="Region">
+          <option>United States</option>
+          <option>Pakistan</option>
+          <option>United Kingdom</option>
+        </select>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small script to toggle mobile nav
+    const menuBtn = document.querySelector('.menu-btn');
+    const nav = document.querySelector('.main-nav');
+
+    menuBtn && menuBtn.addEventListener('click', () => {
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
